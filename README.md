@@ -38,6 +38,12 @@ pip install pytest && pytest
 - [ ] GeoIP enrichment
 - [ ] Slack/Telegram alerts
 - [ ] Auto-block suggestions (fail2ban rules)
-
+ ## Limitations
+- IPv4 only (IPv6 addresses are ignored)
+- Parses only "Failed password" and "Accepted" SSH messages
+- No support for rotated/compressed logs (.gz)
+- Log lines have no year, so use --year
+- Tested on a synthetic sample log, not yet on real server logs
+- Educational project, not a replacement for tools like fail2ban or a SIEM
 ## Disclaimer
 Defensive use only, on logs you own or are authorized to analyze.
