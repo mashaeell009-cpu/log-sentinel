@@ -1,5 +1,5 @@
 # 🛡️ Log Sentinel
-
+![demo](log_sentinel_screenshot.png)
 أداة دفاعية خفيفة تحلل سجلات SSH (`auth.log`) وتكشف الهجمات الشائعة وتربطها بـ **MITRE ATT&CK**.
 A lightweight defensive tool that analyzes SSH auth logs and flags attacks mapped to MITRE ATT&CK.
 
